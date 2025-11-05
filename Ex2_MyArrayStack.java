@@ -8,6 +8,9 @@ interface MyStack<T> {
     public int size();
 }
 
+sd jaasd ; 
+dak ; 
+
 class StackEmptyException extends RuntimeException {
     public StackEmptyException(String message) {
         super(message);
@@ -32,6 +35,8 @@ public class Ex2_MyArrayStack<T> implements MyStack<T> {
         stackArray[top] = element;
         top++;
     }
+    sadk;
+    sas;
 
     @Override
     public T pop() throws StackEmptyException {
@@ -64,6 +69,7 @@ public class Ex2_MyArrayStack<T> implements MyStack<T> {
     public int size() {
         return top;
     }
+    asd ;
 
     private void expandCapacity() {
         stackArray = Arrays.copyOf(stackArray, stackArray.length * 2);
@@ -91,4 +97,5 @@ public class Ex2_MyArrayStack<T> implements MyStack<T> {
         System.out.println("Is empty? " + stack.isEmpty());
         System.out.println("Size: " + stack.size());
     }
+
 }
